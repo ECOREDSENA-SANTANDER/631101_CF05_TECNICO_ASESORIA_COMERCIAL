@@ -157,18 +157,18 @@
       .col-12.bloquet-wrap
         .bloquet(data-aos="fade-left")
           .mod.mod--1
-            img.mod__ima.d-none.d-lg-block(src="@/assets/curso/tema1/6.svg", alt="")
+            img.mod__ima.d-none.d-lg-block(src="@/assets/curso/tema1/6.svg")
             p.mb-3 #[b Venta personal]
             p.mb-0 Se desarrolla mediante la interacción directa entre el asesor comercial y el cliente, ya sea en establecimientos comerciales, visitas empresariales o encuentros virtuales.
           .mod.mod--2
-            img.mod__ima.d-none.d-lg-block(src="@/assets/curso/tema1/7.svg", alt="")
+            img.mod__ima.d-none.d-lg-block(src="@/assets/curso/tema1/7.svg")
             p.mb-3 #[b Venta multinivel]
             p.mb-0 Corresponde a un modelo de comercialización mediante redes de distribuidores independientes, quienes pueden recibir compensaciones por sus ventas y, según el modelo, por la actividad comercial de su red. Su funcionamiento debe ajustarse a la normativa aplicable.
           .mod.mod--3
-            img.mod__ima.d-none.d-lg-block(src="@/assets/curso/tema1/8.svg", alt="")
+            img.mod__ima.d-none.d-lg-block(src="@/assets/curso/tema1/8.svg")
             p.mb-3 #[b Venta en línea o comercio electrónico]
             p.mb-0 Utiliza plataformas digitales para ofrecer productos o servicios, gestionar pedidos y facilitar transacciones comerciales.
-          img.mod__mujer(src="@/assets/curso/tema1/9.svg", alt="")
+          img.mod__mujer(src="@/assets/curso/tema1/9.svg")
 
 
     separador
@@ -242,15 +242,15 @@
               p.mb-0 Por ejemplo, una empresa de electrodomésticos puede desarrollar una estrategia dirigida a clientes que buscan equipos de bajo consumo energético, ofreciendo asesoría especializada, alternativas de financiación y acompañamiento posventa.
         p.mb-0 Amplíe sus conocimientos sobre estrategias de ventas. Le invitamos a consultar el video del Ecosistema de Recursos Educativos Digitales SENA, para fortalecer la comprensión de las técnicas y estrategias comerciales que contribuyen a mejorar la atención al cliente y el desarrollo del proceso de venta.
     
-    .tit-ico.mb-5(data-aos="fade-right")
-      img.tit-ico__img(src="@/assets/curso/tema1/20.svg", alt="")
+    .tit-ico.mb-4(data-aos="fade-right")
+      img.tit-ico__img(src="@/assets/curso/tema1/20.svg")
       h4.mb-0 Estrategia de ventas
 
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")           
       .col-lg-12
         figure
           .video
-            iframe(width="560" height="315" src="https://www.youtube.com/embed/mwk2MnDXtPI?si=cj7Oive9lM9E04k9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+            iframe(width="560" height="315" src="https://www.youtube.com/embed/-qE35zRZadU?si=J6aLsWrZ6dManUc6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
         figcaption Video. Estrategia de ventas
 
     .tit-doble.mb-5(data-aos="fade-right")
@@ -404,7 +404,7 @@
           p.mb-0.mx-lg-2 Estas actividades pueden desarrollarse mediante juegos de roles, estudios de caso, simulaciones comerciales y ejercicios de aplicación, en los cuales los aprendices asumen diferentes funciones, principalmente las de asesor comercial y cliente. De esta manera, se promueve el desarrollo de habilidades como la comunicación asertiva, la empatía, la argumentación comercial, la resolución de problemas y la toma de decisiones.
 
     .tit-ico.mb-4(data-aos="fade-right")
-      img.tit-ico__img(src="@/assets/curso/tema1/20.svg", alt="")
+      img.tit-ico__img(src="@/assets/curso/tema1/20.svg")
       h4.mb-0 Características de las clínicas de venta
 
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
@@ -553,7 +553,7 @@
               .tarjeta.bg-white.p-4.p-lg-5.h-100
                 TarjetaAudio.color-acento-botones.mb-0(
                 texto="Cómo transformar el punto de venta en una experiencia de compra"
-                :audio="require_src('@/assets/actividad/audio/end-game-success.mp3')"
+                :audio="require_src('@/assets/actividad/audio/Podcast_CF5-631101_Tecnico_en_Asesoria_comercial.mp3')"
               ).mb-0
                 p.mb-0 
 
