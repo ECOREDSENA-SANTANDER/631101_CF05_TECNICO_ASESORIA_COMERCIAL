@@ -21,7 +21,7 @@ export default {
       tema: 'Aplicando estrategias de venta, comunicación y <em>merchandising.</em>',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Identificar la importancia de las fases de la venta, el rol de la comunicación y el impacto del <em>merchandising</em> en el fortalecimiento de la relación con el cliente.',
+        '<b> Objetivo:</b> identificar la importancia de las fases de la venta, el rol de la comunicación y el impacto del <em>merchandising</em> en el fortalecimiento de la relación con el cliente.',
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO',

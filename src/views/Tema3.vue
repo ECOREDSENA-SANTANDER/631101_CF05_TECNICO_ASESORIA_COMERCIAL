@@ -37,7 +37,7 @@
             .col-lg-2
               img.img-t.mb-lg-0.mb-4(src='@/assets/curso/tema3/3.svg')
             .col-lg-10
-              p.mb-0 Concepto de comunicación: la comunicación es el proceso mediante el cual dos o más personas intercambian mensajes utilizando un lenguaje y un canal determinado, con el propósito de compartir información, expresar ideas, establecer acuerdos o generar una respuesta.
+              p.mb-0 #[b Concepto de comunicación:] la comunicación es el proceso mediante el cual dos o más personas intercambian mensajes utilizando un lenguaje y un canal determinado, con el propósito de compartir información, expresar ideas, establecer acuerdos o generar una respuesta.
         p.mb-0 En las organizaciones, la comunicación también permite coordinar actividades, transmitir instrucciones, fortalecer las relaciones laborales y contribuir al cumplimiento de los objetivos empresariales.
 
     .bg12.p-lg-5.p-4.mb-5(data-aos="fade-left")
@@ -241,16 +241,16 @@
 
     .row.justify-content-center.align-items-stretch.mb-lg-5.mb-4(data-aos="fade-left")
       .col-lg-5.col-md-6.pe-lg-0.pe-md-0.mb-lg-0.mb-4
-        .bg2.p-lg-5.p-4.h-100.text-center
+        .bg2.p-lg-5.p-4.h-100
           .caja-img.mb-4
             img(src='@/assets/curso/tema3/7.svg')
-          h3.mb-4 Comunicación efectiva
+          h3.mb-4.text-center Comunicación efectiva
           p.mb-0 Consiste en transmitir y comprender mensajes de manera clara, precisa y oportuna, procurando que la información cumpla su propósito.
       .col-lg-5.col-md-6.ps-lg-0.ps-md-0.mb-lg-0.mb-4
-        .bg3.p-lg-5.p-4.h-100.text-center
+        .bg3.p-lg-5.p-4.h-100
           .caja-img.mb-4
             img(src='@/assets/curso/tema3/8.svg')
-          h3.mb-4 Comunicación asertiva
+          h3.mb-4.text-center Comunicación asertiva
           p.mb-0 Es la capacidad de expresar ideas, necesidades y opiniones de manera clara, respetuosa y firme, reconociendo los derechos y puntos de vista de las demás personas.
 
     p.mb-5(data-aos="fade-right") Por ejemplo, cuando un asesor identifica que un producto no está disponible, debe comunicar la situación con claridad y proponer alternativas, evitando generar expectativas que la empresa no pueda cumplir.

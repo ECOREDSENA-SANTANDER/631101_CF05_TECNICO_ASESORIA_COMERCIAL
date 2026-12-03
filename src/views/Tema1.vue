@@ -186,40 +186,40 @@
     .row.justify-content-center.align-items-center.mb-0(data-aos="fade-left")
       .col-lg-12
         SlyderF(columnas="col-md-6 col-xl-4")
-          .tarjeta.tarjeta--slyder.b2.p-4.text-center
+          .tarjeta.tarjeta--slyder.b2.p-4
             .caja-img.mt-3.mb-4
               img(src='@/assets/curso/tema1/11.svg')
-            h4.mb-4 Prospección
+            h4.mb-4.text-center Prospección
             p.mb-0 Consiste en identificar personas o empresas que podrían estar interesadas en adquirir los productos o servicios ofrecidos. Incluye la búsqueda de contactos, la identificación de oportunidades y la selección de clientes potenciales.
-          .tarjeta.tarjeta--slyder.b2.p-4.text-center
+          .tarjeta.tarjeta--slyder.b2.p-4
             .caja-img.mt-3.mb-4
               img(src='@/assets/curso/tema1/12.svg')
-            h4.mb-4 Acercamiento
+            h4.mb-4.text-center Acercamiento
             p.mb-0 Corresponde al primer contacto comercial. Durante esta etapa se prepara la información del cliente, se establece una comunicación respetuosa y se genera un ambiente de confianza.
-          .tarjeta.tarjeta--slyder.b2.p-4.text-center
+          .tarjeta.tarjeta--slyder.b2.p-4
             .caja-img.mt-3.mb-4
               img(src='@/assets/curso/tema1/13.svg')
-            h4.mb-4 Entrevista comercial
+            h4.mb-4.text-center Entrevista comercial
             p.mb-0 Permite profundizar en las necesidades, expectativas, preferencias y condiciones de compra del cliente mediante preguntas pertinentes y una comunicación asertiva.
-          .tarjeta.tarjeta--slyder.b2.p-4.text-center
+          .tarjeta.tarjeta--slyder.b2.p-4
             .caja-img.mt-3.mb-4
               img(src='@/assets/curso/tema1/14.svg')
-            h4.mb-4 Presentación y demostración
+            h4.mb-4.text-center Presentación y demostración
             p.mb-0 Consiste en explicar las características, ventajas y beneficios del producto o servicio, relacionándolos con las necesidades identificadas.
-          .tarjeta.tarjeta--slyder.b2.p-4.text-center
+          .tarjeta.tarjeta--slyder.b2.p-4
             .caja-img.mt-3.mb-4
               img(src='@/assets/curso/tema1/15.svg')
-            h4.mb-4 Negociación
+            h4.mb-4.text-center Negociación
             p.mb-0  Comprende el intercambio de propuestas y la resolución de inquietudes relacionadas con precios, condiciones comerciales, garantías, tiempos de entrega y otros aspectos relevantes.
-          .tarjeta.tarjeta--slyder.b2.p-4.text-center
+          .tarjeta.tarjeta--slyder.b2.p-4
             .caja-img.mt-3.mb-4
               img(src='@/assets/curso/tema1/16.svg')
-            h4.mb-4 Cierre de la venta
+            h4.mb-4.text-center Cierre de la venta
             p.mb-0 Se concreta cuando el cliente acepta la propuesta comercial y se formalizan las condiciones acordadas, de acuerdo con los procedimientos de la organización.
-          .tarjeta.tarjeta--slyder.b2.p-4.text-center
+          .tarjeta.tarjeta--slyder.b2.p-4
             .caja-img.mt-3.mb-4
               img(src='@/assets/curso/tema1/17.svg')
-            h4.mb-4 Posventa y fidelización
+            h4.mb-4.text-center Posventa y fidelización
             p.mb-0 Incluye las actividades posteriores a la compra, como el seguimiento de la satisfacción, la atención de solicitudes, el cumplimiento de garantías y el fortalecimiento de relaciones comerciales a largo plazo.
 
 
@@ -540,7 +540,7 @@
               p.mb-4 El asesor comercial contribuye a la implementación del #[em merchandising] mediante la organización de los productos, la actualización de la información comercial y la verificación de las condiciones de exhibición, de acuerdo con los procedimientos establecidos por la empresa.
               p.mb-4 Por ejemplo, en un establecimiento de productos tecnológicos, los computadores pueden organizarse según sus características y usos, acompañados de información sobre precios, especificaciones y condiciones comerciales. Esta disposición facilita la comparación de alternativas y permite al asesor orientar al cliente hacia productos acordes con sus necesidades.
               p.mb-4 La aplicación adecuada del #[em merchandising] complementa las estrategias y técnicas de venta, favorece la organización del establecimiento y contribuye a una experiencia de compra satisfactoria.
-              p.mb-0 Le invitamos a acceder al pódcast, en el que se abordan estrategias de #[em merchandising,] organización comercial, comportamiento del consumidor y gestión de productos para fortalecer la asesoría y mejorar la experiencia de compra.
+              p.mb-0 Se invita a acceder al pódcast, en el que se abordan estrategias de #[em merchandising,] organización comercial, comportamiento del consumidor y gestión de productos para fortalecer la asesoría y mejorar la experiencia de compra.
       .col-lg-4.d-none.d-lg-block
         img(src='@/assets/curso/tema1/34.png')
 

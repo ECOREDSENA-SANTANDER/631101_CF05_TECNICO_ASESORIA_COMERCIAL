@@ -35,64 +35,58 @@
               .titulo-sexto.mb-4
                 h5 Tabla 7.
                 | Elementos de una transacción comercial
-              .row.justify-content-center.align-items-center.mb-0
-                .col-lg-10.mb-lg-0.mb-4
-                  .tabla-a.tabla-peq.tab-peq7.mb-0
-                    table
-                      thead
-                        tr
-                          th Elemento
-                          th Descripción
-                      tbody
-                        tr.bgw
-                          td Comprador
-                          td Persona o empresa que adquiere un producto o servicio para satisfacer una necesidad.
-                        tr.bgr
-                          td Vendedor
-                          td Persona o empresa que ofrece y comercializa bienes o servicios.
-                        tr.bgw
-                          td Bien o servicio
-                          td Producto o actividad que constituye el objeto de la operación comercial.
-                        tr.bgr
-                          td Precio
-                          td Valor económico acordado por las partes para realizar la compra.
-                        tr.bgw
-                          td Forma de pago
-                          td Medio o mecanismo utilizado para cancelar el valor de la transacción.
-                        tr.bgr
-                          td Condiciones comerciales
-                          td Acuerdos relacionados con descuentos, plazos, garantías, entrega y otras obligaciones.
-                        tr.bgw
-                          td Soportes documentales
-                          td Documentos que respaldan la operación, como facturas, recibos y comprobantes de pago.
-                .col-lg-2
-                  p.mb-0 Estos elementos permiten establecer con claridad las responsabilidades de cada participante y facilitan el cumplimiento de los acuerdos comerciales. Dependiendo del tipo de operación, pueden intervenir otros servicios, como transporte, instalación, seguros o asistencia técnica.
+              .tabla-a.tabla-peq.tab-peq7.mb-4
+                table
+                  thead
+                    tr
+                      th Elemento
+                      th Descripción
+                  tbody
+                    tr.bgw
+                      td Comprador
+                      td Persona o empresa que adquiere un producto o servicio para satisfacer una necesidad.
+                    tr.bgr
+                      td Vendedor
+                      td Persona o empresa que ofrece y comercializa bienes o servicios.
+                    tr.bgw
+                      td Bien o servicio
+                      td Producto o actividad que constituye el objeto de la operación comercial.
+                    tr.bgr
+                      td Precio
+                      td Valor económico acordado por las partes para realizar la compra.
+                    tr.bgw
+                      td Forma de pago
+                      td Medio o mecanismo utilizado para cancelar el valor de la transacción.
+                    tr.bgr
+                      td Condiciones comerciales
+                      td Acuerdos relacionados con descuentos, plazos, garantías, entrega y otras obligaciones.
+                    tr.bgw
+                      td Soportes documentales
+                      td Documentos que respaldan la operación, como facturas, recibos y comprobantes de pago.
+              p.mb-0 Estos elementos permiten establecer con claridad las responsabilidades de cada participante y facilitan el cumplimiento de los acuerdos comerciales. Dependiendo del tipo de operación, pueden intervenir otros servicios, como transporte, instalación, seguros o asistencia técnica.
           .row.justify-content-center.align-items-center(titulo="Tipos de transacciones comerciales")
             .col-lg-12
               p.mb-4 Las transacciones comerciales pueden clasificarse según el momento en que se realiza el pago.
               .titulo-sexto.mb-4
                 h5 Tabla 8.
                 | Tipos de transacciones comerciales
-              .row.justify-content-center.align-items-center.mb-0
-                .col-lg-10.mb-lg-0.mb-4
-                  .tabla-a.tabla-peq.tab-peq8.mb-0
-                    table
-                      thead
-                        tr
-                          th Tipo
-                          th Descripción
-                          th Ejemplo
-                      tbody
-                        tr.bgw
-                          td Transacción de contado
-                          td El comprador cancela el valor total de la compra en el momento acordado, generalmente al efectuar la operación.
-                          td Un cliente compra una camisa y paga inmediatamente mediante tarjeta débito.
-                        tr.bgr
-                          td Transacción a crédito
-                          td El comprador adquiere el bien o servicio y se compromete a pagar posteriormente, de acuerdo con las condiciones pactadas.
-                          td Una empresa adquiere equipos de oficina y acuerda pagar la factura en 30 días.
-                .col-lg-2
-                  p.mb-0 En las transacciones a crédito es importante informar las fechas de vencimiento, los intereses cuando correspondan, los requisitos de financiación y las consecuencias del incumplimiento.
+              .tabla-a.tabla-peq.tab-peq8.mb-4
+                table
+                  thead
+                    tr
+                      th Tipo
+                      th Descripción
+                      th Ejemplo
+                  tbody
+                    tr.bgw
+                      td Transacción de contado
+                      td El comprador cancela el valor total de la compra en el momento acordado, generalmente al efectuar la operación.
+                      td Un cliente compra una camisa y paga inmediatamente mediante tarjeta débito.
+                    tr.bgr
+                      td Transacción a crédito
+                      td El comprador adquiere el bien o servicio y se compromete a pagar posteriormente, de acuerdo con las condiciones pactadas.
+                      td Una empresa adquiere equipos de oficina y acuerda pagar la factura en 30 días.
+              p.mb-0 En las transacciones a crédito es importante informar las fechas de vencimiento, los intereses cuando correspondan, los requisitos de financiación y las consecuencias del incumplimiento.
           .row.justify-content-center.align-items-center(titulo="Proceso de una transacción comercial")
             .col-lg-12
               p.mb-4 Una transacción comercial comprende diferentes actividades que deben desarrollarse de manera organizada para garantizar el cumplimiento de los acuerdos entre comprador y vendedor.
@@ -210,7 +204,7 @@
             .col-lg-4.d-none.d-lg-block
               img(src='@/assets/curso/tema2/5.svg')
       .col-lg-5
-        p.mb-4 Importancia de los documentos comerciales
+        p.mb-4 Importancia de los documentos comerciales:
         ul.lista-ul.mb-0
           li.d-flex.mb-1
             i.fas.fa-user
@@ -368,16 +362,16 @@
 
     .row.justify-content-center.align-items-stretch.mb-0(data-aos="fade-left")
       .col-lg-5.col-md-6.pe-lg-0.pe-md-0.mb-lg-0.mb-4
-        .bg2.p-lg-5.p-4.h-100.text-center 
+        .bg2.p-lg-5.p-4.h-100 
           .caja-img.mb-4
             img(src='@/assets/curso/tema2/9.svg')
-          h3.mb-4 Condiciones de entrega en el comercio internacional
+          h3.mb-4.text-center  Condiciones de entrega en el comercio internacional
           p.mb-0 Cuando las transacciones comerciales implican el transporte internacional de mercancías, pueden utilizarse los términos internacionales de comercio. Estos términos son establecidos por la Cámara de Comercio Internacional (ICC) y permiten definir las responsabilidades del comprador y del vendedor respecto a las actividades, los costos y los riesgos relacionados con la entrega de mercancías.
       .col-lg-5.col-md-6.ps-lg-0.ps-md-0.mb-lg-0.mb-4
-        .bg3.p-lg-5.p-4.h-100.text-center 
+        .bg3.p-lg-5.p-4.h-100
           .caja-img.mb-4
             img(src='@/assets/curso/tema2/10.svg')
-          h3.mb-4 Importancia de establecer condiciones de entrega claras
+          h3.mb-4.text-center  Importancia de establecer condiciones de entrega claras
           p.mb-4 Definir adecuadamente las condiciones de entrega permite organizar los procesos logísticos, prevenir incumplimientos y proporcionar información confiable al comprador. Por esta razón, el asesor comercial debe comunicar los plazos, costos, responsabilidades y procedimientos establecidos por la empresa, evitando ofrecer compromisos que no puedan garantizarse.
           p.mb-0 El cumplimiento de estas condiciones contribuye a fortalecer la confianza del cliente, mejorar la calidad del servicio y favorecer relaciones comerciales duraderas.
 
